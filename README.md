@@ -37,7 +37,9 @@ Configurar variables de entorno:
 MONGO_URI="mongodb+srv://<usuario>:<password>@<cluster>.mongodb.net/?retryWrites=true&w=majority"
 
 Ejecución Paso a Paso
-Desde la carpeta donde se encuentran los scripts (datos/):Carga inicial de datos operativos (mercabox):
+Desde la carpeta donde se encuentran los scripts (datos/):
+cd datos
+Carga inicial de datos operativos (mercabox):
 python cargar.py
 Consultas diagnósticas Q1–Q4 y operaciones CRUD:
 python consultas.py
