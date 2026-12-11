@@ -45,7 +45,6 @@ python crud.py
 Ejecución del pipeline ETL (T1 a T6 → mercabox_analitica):
 python etl.py
 
-T1: Elimina pedidos duplicados por (cliente_id, fecha) (1.525 → 1.500).T2: Normaliza regiones (strip y title), consolidando 17 representaciones (10 variantes inconsistentes + 7 formas base) en las 7 regiones oficiales.T3: Convierte precio_unitario de texto a numérico (2.601 ítems procesados).T4: Convierte fecha a formato fecha y extrae mes (AAAA-MM).T5: Desanida items de pedidos "Completado" (1.219) y cruza con productos y clientes (2.103 documentos en detalle_ventas).T6: Calcula total, completado, cliente_nuevo y normaliza campana ("Sin campaña").
 
 Levantar la API REST en Flask:
 python api.py
@@ -57,5 +56,4 @@ Prueba de actualización incremental :
 python agregar_pedidos.py
 python etl.py
 
-Resultados Principales (Tras Actualización)Indicador / MétricaMetaResultadoEstadoVentas totales≥ $110.000.000$119.065.900CumpleTicket promedio≥ $100.000$96.880,31Bajo metaTasa de conversión %≥ 80%81,39%CumplePedidos de clientes nuevos %≥ 25%21,72%Bajo meta
 
